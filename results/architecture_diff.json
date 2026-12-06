@@ -1,0 +1,34 @@
+{
+  "published": {
+    "name": "published",
+    "vlm_layers": 32,
+    "expert_layers": 32,
+    "expert_hidden": 480,
+    "params": 604934176,
+    "tensors": 788
+  },
+  "ours": {
+    "name": "ours",
+    "vlm_layers": 16,
+    "expert_layers": 16,
+    "expert_hidden": 720,
+    "params": 450046176,
+    "tensors": 500
+  },
+  "ms_per_policy_call": {
+    "published": 129.56,
+    "ours": 84.93
+  },
+  "speed_ratio_ours_faster": 1.525,
+  "cause": "CORRECTED: this is NOT a default drifting. N = L/2 layer skipping is SmolVLA's intended design (arXiv:2506.01844v1 \u00a73.1 'Faster inference through layer skipping'; contribution (i); \u00a74.7 Table 8 ablation), and expert hidden size 0.75*d is the paper's choice too (Table 9). The official lerobot/smolvla_base config has num_vlm_layers=16, expert_width_multiplier=0.75 and the Video-Instruct backbone - all three identical to ours. OUR run follows the paper; the published LIBERO checkpoint departs from it (num_vlm_layers=0 i.e. full 32 layers, expert_width_multiplier=0.5, non-video SmolVLM2-500M-Instruct).",
+  "evidence": "layer counts read from both checkpoints' safetensors headers",
+  "confounds": [
+    "depth: 16 vs 32 VLM text layers",
+    "expert width: 0.75*d vs 0.5*d",
+    "initialisation: raw VLM for ours; not stated for the published checkpoint",
+    "training budget: 23,400 steps for ours; unpublished for the published checkpoint"
+  ],
+  "claim": "comparable accuracy at 74% of the parameters and 1.53x faster inference on the same GPU. NOT evidence that depth does not matter: four factors differ at once.",
+  "isolating_experiment": "same recipe, same budget, num_vlm_layers 16 vs 32 - the controlled depth ablation this project did not run",
+  "paper_reference": "arXiv:2506.01844v1, sections 3.1 and 4.7 (Tables 8 and 9)"
+}

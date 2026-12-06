@@ -1,0 +1,30 @@
+{
+  "fps": 20,
+  "note": "episode length from mp4 mvhd duration x fps",
+  "per_model": {
+    "published": {
+      "n": 100,
+      "mean": 153.01,
+      "median": 111.0,
+      "mean_succ": 103.625,
+      "mean_fail": 280.0,
+      "total": 15301.0
+    },
+    "ours": {
+      "n": 100,
+      "mean": 154.65,
+      "median": 113.5,
+      "mean_succ": 110.60810810810811,
+      "mean_fail": 280.0,
+      "total": 15465.0
+    }
+  },
+  "eval_s": {
+    "published": 1982.4,
+    "ours": 1313.5
+  },
+  "ms_per_env_step": {
+    "published": 129.56,
+    "ours": 84.93
+  }
+}

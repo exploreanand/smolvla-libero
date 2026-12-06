@@ -1,0 +1,185 @@
+{
+  "alpha": 0.0167,
+  "conditions": {
+    "ours_nas1_seed1000": {
+      "nas": 1,
+      "seed": 1000,
+      "successes": 74,
+      "n": 100,
+      "pc_success": 74.0,
+      "ci95": [
+        64.6,
+        81.6
+      ],
+      "wall_s": 1353.3,
+      "gpu": "A10G"
+    },
+    "ours_nas1_seed2000": {
+      "nas": 1,
+      "seed": 2000,
+      "successes": 75,
+      "n": 100,
+      "pc_success": 75.0,
+      "ci95": [
+        65.7,
+        82.5
+      ],
+      "wall_s": 1025.8,
+      "gpu": "L40S"
+    },
+    "ours_nas1_seed3000": {
+      "nas": 1,
+      "seed": 3000,
+      "successes": 82,
+      "n": 100,
+      "pc_success": 82.0,
+      "ci95": [
+        73.3,
+        88.3
+      ],
+      "wall_s": 950.2,
+      "gpu": "L40S"
+    },
+    "eval_ours": {
+      "nas": 50,
+      "seed": 1000,
+      "successes": 58,
+      "n": 100,
+      "pc_success": 58.0,
+      "ci95": [
+        48.2,
+        67.2
+      ],
+      "wall_s": 375.4,
+      "gpu": "L40S"
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "ours vs published, nas=1, seed 1000 (secondary)",
+      "n": 100,
+      "ours_only": 13,
+      "published_only": 11,
+      "mcnemar_p_exact": 0.83882,
+      "unpaired_z": 0.319,
+      "unpaired_p": 0.750071,
+      "significant": false
+    },
+    {
+      "comparison": "ours vs published, nas=1, seed 2000 (exploratory)",
+      "n": 100,
+      "ours_only": 21,
+      "published_only": 12,
+      "mcnemar_p_exact": 0.162756,
+      "unpaired_z": 1.395,
+      "unpaired_p": 0.162873,
+      "significant": false
+    },
+    {
+      "comparison": "ours vs published, nas=1, seed 3000 (exploratory)",
+      "n": 100,
+      "ours_only": 19,
+      "published_only": 7,
+      "mcnemar_p_exact": 0.028959,
+      "unpaired_z": 1.987,
+      "unpaired_p": 0.046945,
+      "significant": false
+    },
+    {
+      "comparison": "ours vs published, nas=50, seed 1000 (exploratory)",
+      "n": 100,
+      "ours_only": 31,
+      "published_only": 19,
+      "mcnemar_p_exact": 0.11892,
+      "unpaired_z": 1.698,
+      "unpaired_p": 0.089429,
+      "significant": false
+    }
+  ],
+  "pooled_nas1": {
+    "successes": 231,
+    "n": 300,
+    "pc_success": 77.0,
+    "ci95": [
+      71.9,
+      81.4
+    ]
+  },
+  "primary_test": {
+    "specification": "ours vs published, nas=1, pooled seeds 1000/2000/3000, McNemar exact, alpha=0.05, single planned comparison",
+    "fixed_at": "2026-12-06T19:13:04+05:30, before any nas=1 result existed",
+    "complete": true,
+    "missing_seeds": [],
+    "n_paired": 300,
+    "ours_successes": 231,
+    "published_successes": 208,
+    "ours_pc": 77.0,
+    "published_pc": 69.3,
+    "ours_ci95": [
+      71.9,
+      81.4
+    ],
+    "published_ci95": [
+      63.9,
+      74.3
+    ],
+    "delta_points": 7.7,
+    "ours_only": 53,
+    "published_only": 30,
+    "mcnemar_p_exact": 0.015232,
+    "alpha": 0.05,
+    "significant": true
+  },
+  "per_task_nas1_seed1000": {
+    "t0": {
+      "ours": 8,
+      "published": 7,
+      "n": 10
+    },
+    "t1": {
+      "ours": 10,
+      "published": 9,
+      "n": 10
+    },
+    "t2": {
+      "ours": 7,
+      "published": 9,
+      "n": 10
+    },
+    "t3": {
+      "ours": 7,
+      "published": 7,
+      "n": 10
+    },
+    "t4": {
+      "ours": 9,
+      "published": 6,
+      "n": 10
+    },
+    "t5": {
+      "ours": 6,
+      "published": 3,
+      "n": 10
+    },
+    "t6": {
+      "ours": 8,
+      "published": 6,
+      "n": 10
+    },
+    "t7": {
+      "ours": 7,
+      "published": 10,
+      "n": 10
+    },
+    "t8": {
+      "ours": 8,
+      "published": 9,
+      "n": 10
+    },
+    "t9": {
+      "ours": 4,
+      "published": 6,
+      "n": 10
+    }
+  }
+}

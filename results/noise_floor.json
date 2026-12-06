@@ -1,0 +1,83 @@
+{
+  "pooled_baseline": {
+    "successes": 208,
+    "n": 300,
+    "pc_success": 69.33,
+    "ci95": [
+      63.9,
+      74.3
+    ]
+  },
+  "per_seed": {
+    "seed1000_nas1": {
+      "successes": 72,
+      "n": 100
+    },
+    "seed2000_nas1": {
+      "successes": 66,
+      "n": 100
+    },
+    "seed3000_nas1": {
+      "successes": 70,
+      "n": 100
+    }
+  },
+  "noise_floor_pairs": [
+    {
+      "a": "seed1000_nas1",
+      "b": "seed2000_nas1",
+      "n": 100,
+      "b_only": 18,
+      "c_only": 12,
+      "discordant": 30,
+      "p1": 72.0,
+      "p2": 66.0,
+      "expected_if_independent": 43.0,
+      "ratio_to_independent": 0.698,
+      "kappa": 0.302,
+      "mcnemar_p": 0.36159
+    },
+    {
+      "a": "seed1000_nas1",
+      "b": "seed3000_nas1",
+      "n": 100,
+      "b_only": 12,
+      "c_only": 10,
+      "discordant": 22,
+      "p1": 72.0,
+      "p2": 70.0,
+      "expected_if_independent": 41.2,
+      "ratio_to_independent": 0.534,
+      "kappa": 0.466,
+      "mcnemar_p": 0.83181
+    },
+    {
+      "a": "seed2000_nas1",
+      "b": "seed3000_nas1",
+      "n": 100,
+      "b_only": 16,
+      "c_only": 20,
+      "discordant": 36,
+      "p1": 66.0,
+      "p2": 70.0,
+      "expected_if_independent": 43.6,
+      "ratio_to_independent": 0.826,
+      "kappa": 0.174,
+      "mcnemar_p": 0.61772
+    }
+  ],
+  "nas10_vs_nas50": {
+    "a": "nas10",
+    "b": "nas50",
+    "n": 100,
+    "b_only": 27,
+    "c_only": 19,
+    "discordant": 46,
+    "p1": 54.0,
+    "p2": 46.0,
+    "expected_if_independent": 50.3,
+    "ratio_to_independent": 0.914,
+    "kappa": 0.086,
+    "mcnemar_p": 0.302
+  }
+}

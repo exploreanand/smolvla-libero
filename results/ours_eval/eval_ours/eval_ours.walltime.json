@@ -1,0 +1,8 @@
+{
+  "name": "eval_ours",
+  "returncode": 0,
+  "wall_seconds": 375.4,
+  "policy": "/opt/ml/checkpoints/main/checkpoints/last/pretrained_model",
+  "n_episodes": "10",
+  "batch_size": "10"
+}

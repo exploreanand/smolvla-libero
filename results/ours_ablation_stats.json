@@ -1,0 +1,127 @@
+{
+  "alpha": 0.0167,
+  "conditions": {
+    "ours_nas1_A10G": {
+      "successes": 74,
+      "n": 100,
+      "pc_success": 74.0,
+      "ci95": [
+        64.6,
+        81.6
+      ]
+    },
+    "ours_nas1_L40S": {
+      "successes": 73,
+      "n": 100,
+      "pc_success": 73.0,
+      "ci95": [
+        63.6,
+        80.7
+      ]
+    },
+    "ours_nas10_L40S": {
+      "successes": 82,
+      "n": 100,
+      "pc_success": 82.0,
+      "ci95": [
+        73.3,
+        88.3
+      ]
+    },
+    "ours_nas50_L40S": {
+      "successes": 58,
+      "n": 100,
+      "pc_success": 58.0,
+      "ci95": [
+        48.2,
+        67.2
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "a": "ours_nas1_A10G",
+      "b": "ours_nas1_L40S",
+      "n_paired": 100,
+      "a_only_success": 16,
+      "b_only_success": 15,
+      "both_success": 58,
+      "both_fail": 11,
+      "mcnemar_p_exact": 1.0,
+      "mcnemar_p_chi2": 1.0,
+      "unpaired_z": 0.16,
+      "unpaired_p": 0.872707,
+      "significant": false
+    },
+    {
+      "a": "ours_nas1_A10G",
+      "b": "ours_nas10_L40S",
+      "n_paired": 100,
+      "a_only_success": 8,
+      "b_only_success": 16,
+      "both_success": 66,
+      "both_fail": 10,
+      "mcnemar_p_exact": 0.15159,
+      "mcnemar_p_chi2": 0.153042,
+      "unpaired_z": -1.366,
+      "unpaired_p": 0.172072,
+      "significant": false
+    },
+    {
+      "a": "ours_nas1_A10G",
+      "b": "ours_nas50_L40S",
+      "n_paired": 100,
+      "a_only_success": 26,
+      "b_only_success": 10,
+      "both_success": 48,
+      "both_fail": 16,
+      "mcnemar_p_exact": 0.011331,
+      "mcnemar_p_chi2": 0.012419,
+      "unpaired_z": 2.388,
+      "unpaired_p": 0.016925,
+      "significant": true
+    },
+    {
+      "a": "ours_nas1_L40S",
+      "b": "ours_nas10_L40S",
+      "n_paired": 100,
+      "a_only_success": 13,
+      "b_only_success": 22,
+      "both_success": 60,
+      "both_fail": 5,
+      "mcnemar_p_exact": 0.175465,
+      "mcnemar_p_chi2": 0.176296,
+      "unpaired_z": -1.524,
+      "unpaired_p": 0.127508,
+      "significant": false
+    },
+    {
+      "a": "ours_nas1_L40S",
+      "b": "ours_nas50_L40S",
+      "n_paired": 100,
+      "a_only_success": 33,
+      "b_only_success": 18,
+      "both_success": 40,
+      "both_fail": 9,
+      "mcnemar_p_exact": 0.048874,
+      "mcnemar_p_chi2": 0.04995,
+      "unpaired_z": 2.231,
+      "unpaired_p": 0.025665,
+      "significant": false
+    },
+    {
+      "a": "ours_nas10_L40S",
+      "b": "ours_nas50_L40S",
+      "n_paired": 100,
+      "a_only_success": 31,
+      "b_only_success": 7,
+      "both_success": 51,
+      "both_fail": 11,
+      "mcnemar_p_exact": 0.000116,
+      "mcnemar_p_chi2": 0.000191,
+      "unpaired_z": 3.703,
+      "unpaired_p": 0.000213,
+      "significant": true
+    }
+  ]
+}

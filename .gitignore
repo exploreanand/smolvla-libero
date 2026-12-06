@@ -1,0 +1,21 @@
+# model weights stay off GitHub (put them on the Hugging Face Hub instead)
+models/
+*.safetensors
+*.pt
+*.pth
+
+# large or noisy outputs
+results/**/*.tar*
+__pycache__/
+.DS_Store
+
+# local AWS tooling venv
+.venv-aws/
+
+# local agent and planning files (not part of the project)
+.claude/
+CLAUDE.md
+SETUP.md
+AWS.md
+claude-settings.json
+*.pid

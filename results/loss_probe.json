@@ -1,0 +1,18 @@
+{
+  "002600": 0.4702074006199837,
+  "018200": 0.2732829786837101,
+  "_delta": -0.19692442193627357,
+  "_relative_pct": -41.880332312214215,
+  "_verdict": "LOWER (learning)",
+  "_config": {
+    "frames": 256,
+    "seed": 7,
+    "dataset": "lerobot/libero",
+    "batch_size": 16,
+    "device": "cuda",
+    "checkpoints": {
+      "002600": "/opt/ml/probe/002600",
+      "018200": "/opt/ml/probe/018200"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "alpha": 0.0167,
+  "conditions": {
+    "nas=1": {
+      "successes": 72,
+      "n": 100,
+      "pc_success": 72.0,
+      "ci95": [
+        62.5,
+        79.9
+      ]
+    },
+    "nas=10": {
+      "successes": 54,
+      "n": 100,
+      "pc_success": 54.0,
+      "ci95": [
+        44.3,
+        63.4
+      ]
+    },
+    "nas=50": {
+      "successes": 46,
+      "n": 100,
+      "pc_success": 46.0,
+      "ci95": [
+        36.6,
+        55.7
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "a": "nas=1",
+      "b": "nas=10",
+      "n_paired": 100,
+      "a_only_success": 24,
+      "b_only_success": 6,
+      "both_success": 48,
+      "both_fail": 22,
+      "mcnemar_p_exact": 0.001431,
+      "mcnemar_p_chi2": 0.001911,
+      "unpaired_z": 2.636,
+      "unpaired_p": 0.008383,
+      "significant": true
+    },
+    {
+      "a": "nas=1",
+      "b": "nas=50",
+      "n_paired": 100,
+      "a_only_success": 35,
+      "b_only_success": 9,
+      "both_success": 37,
+      "both_fail": 19,
+      "mcnemar_p_exact": 0.000106,
+      "mcnemar_p_chi2": 0.000164,
+      "unpaired_z": 3.738,
+      "unpaired_p": 0.000185,
+      "significant": true
+    },
+    {
+      "a": "nas=10",
+      "b": "nas=50",
+      "n_paired": 100,
+      "a_only_success": 27,
+      "b_only_success": 19,
+      "both_success": 27,
+      "both_fail": 27,
+      "mcnemar_p_exact": 0.301996,
+      "mcnemar_p_chi2": 0.302028,
+      "unpaired_z": 1.131,
+      "unpaired_p": 0.257899,
+      "significant": false
+    }
+  ]
+}

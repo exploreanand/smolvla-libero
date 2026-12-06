@@ -1,0 +1,10 @@
+{
+  "name": "ours_nas1_seed2000",
+  "returncode": 0,
+  "wall_seconds": 1025.8,
+  "policy": "/opt/ml/policy",
+  "n_episodes": "10",
+  "batch_size": "10",
+  "n_action_steps": "1",
+  "seed": "2000"
+}

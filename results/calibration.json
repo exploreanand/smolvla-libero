@@ -1,0 +1,29 @@
+{
+  "source": "smolvla-calibtrain-20261206-095009 (150-step calibration run)",
+  "instance": "ml.g6e.2xlarge (NVIDIA L40S 46068 MiB)",
+  "batch_size": 64,
+  "num_workers": 8,
+  "video_backend": "pyav",
+  "steady_state_step_per_s": 1.91,
+  "seconds_per_step": 0.5236,
+  "steps_per_hour": 6876,
+  "dataset_num_frames": 273465,
+  "dataset_num_episodes": 1693,
+  "num_learnable_params": 99880992,
+  "num_total_params": 450046176,
+  "budget_hours": 3.5,
+  "main_steps": 23400,
+  "save_freq": 2600,
+  "epochs_equivalent": 5.48,
+  "note": "CORRECTED 19:05: an earlier note here said LeRobot 0.7.1 emits no data_s/updt_s split. That was wrong. The split is present, but on the SAME physical line as the tqdm bar (the bar writes a carriage return, then the INFO record follows), so a parser looking for lines starting with 'step:' finds nothing. The INFO field also abbreviates the step as '1K'/'20K', so the exact step has to come from the tqdm bar. Measured values are in train_curve.json.",
+  "measured_from_full_log": {
+    "median_step_s": 0.527,
+    "step_per_s": 1.898,
+    "data_s_pct_of_step": 0.57,
+    "updt_s_pct_of_step": 98.48,
+    "median_mem_gb": 12.19,
+    "peak_mem_gb": 12.21,
+    "gpu_memory_total_gb": 46.07,
+    "comment": "data loading is 0.57% of step time, so pyav was never the bottleneck with num_workers=8. Only 26% of the L40S's 46 GB was used at batch 64."
+  }
+}

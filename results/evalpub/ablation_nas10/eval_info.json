@@ -1,0 +1,1576 @@
+{
+  "per_task": [
+    {
+      "task_group": "libero_spatial",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "successes": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "video_paths": [
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_0.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_1.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_2.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_3.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_4.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_5.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_6.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_7.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_8.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1000
+          },
+          {
+            "episode_ix": 1,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1001
+          },
+          {
+            "episode_ix": 2,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1002
+          },
+          {
+            "episode_ix": 3,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1003
+          },
+          {
+            "episode_ix": 4,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1004
+          },
+          {
+            "episode_ix": 5,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1005
+          },
+          {
+            "episode_ix": 6,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1006
+          },
+          {
+            "episode_ix": 7,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1007
+          },
+          {
+            "episode_ix": 8,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1008
+          },
+          {
+            "episode_ix": 9,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1009
+          }
+        ]
+      },
+      "n_episodes": 10,
+      "n_success": 8,
+      "pc_success": 80.0,
+      "pc_success_ci95": [
+        49.01624715366418,
+        94.33178485456247
+      ]
+    },
+    {
+      "task_group": "libero_spatial",
+      "task_id": 1,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "max_rewards": [
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "successes": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "video_paths": [
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_0.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_1.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_2.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_3.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_4.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_5.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_6.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_7.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_8.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1000
+          },
+          {
+            "episode_ix": 1,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1001
+          },
+          {
+            "episode_ix": 2,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1002
+          },
+          {
+            "episode_ix": 3,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1003
+          },
+          {
+            "episode_ix": 4,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1004
+          },
+          {
+            "episode_ix": 5,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1005
+          },
+          {
+            "episode_ix": 6,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1006
+          },
+          {
+            "episode_ix": 7,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1007
+          },
+          {
+            "episode_ix": 8,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1008
+          },
+          {
+            "episode_ix": 9,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1009
+          }
+        ]
+      },
+      "n_episodes": 10,
+      "n_success": 7,
+      "pc_success": 70.0,
+      "pc_success_ci95": [
+        39.677814746114535,
+        89.2208732593699
+      ]
+    },
+    {
+      "task_group": "libero_spatial",
+      "task_id": 2,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_rewards": [
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "successes": [
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "video_paths": [
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_0.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_1.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_2.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_3.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_4.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_5.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_6.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_7.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_8.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1000
+          },
+          {
+            "episode_ix": 1,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1001
+          },
+          {
+            "episode_ix": 2,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1002
+          },
+          {
+            "episode_ix": 3,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1003
+          },
+          {
+            "episode_ix": 4,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1004
+          },
+          {
+            "episode_ix": 5,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1005
+          },
+          {
+            "episode_ix": 6,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1006
+          },
+          {
+            "episode_ix": 7,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1007
+          },
+          {
+            "episode_ix": 8,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1008
+          },
+          {
+            "episode_ix": 9,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1009
+          }
+        ]
+      },
+      "n_episodes": 10,
+      "n_success": 6,
+      "pc_success": 60.0,
+      "pc_success_ci95": [
+        31.267376973365828,
+        83.18196702937637
+      ]
+    },
+    {
+      "task_group": "libero_spatial",
+      "task_id": 3,
+      "metrics": {
+        "sum_rewards": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "max_rewards": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "successes": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "video_paths": [
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_0.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_1.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_2.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_3.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_4.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_5.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_6.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_7.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_8.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          },
+          {
+            "episode_ix": 1,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1001
+          },
+          {
+            "episode_ix": 2,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1002
+          },
+          {
+            "episode_ix": 3,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1003
+          },
+          {
+            "episode_ix": 4,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1004
+          },
+          {
+            "episode_ix": 5,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1005
+          },
+          {
+            "episode_ix": 6,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1006
+          },
+          {
+            "episode_ix": 7,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1007
+          },
+          {
+            "episode_ix": 8,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1008
+          },
+          {
+            "episode_ix": 9,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1009
+          }
+        ]
+      },
+      "n_episodes": 10,
+      "n_success": 3,
+      "pc_success": 30.0,
+      "pc_success_ci95": [
+        10.779126740630101,
+        60.322185253885465
+      ]
+    },
+    {
+      "task_group": "libero_spatial",
+      "task_id": 4,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "max_rewards": [
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "successes": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "video_paths": [
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_0.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_1.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_2.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_3.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_4.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_5.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_6.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_7.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_8.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1000
+          },
+          {
+            "episode_ix": 1,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1001
+          },
+          {
+            "episode_ix": 2,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1002
+          },
+          {
+            "episode_ix": 3,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1003
+          },
+          {
+            "episode_ix": 4,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1004
+          },
+          {
+            "episode_ix": 5,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1005
+          },
+          {
+            "episode_ix": 6,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1006
+          },
+          {
+            "episode_ix": 7,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1007
+          },
+          {
+            "episode_ix": 8,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1008
+          },
+          {
+            "episode_ix": 9,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1009
+          }
+        ]
+      },
+      "n_episodes": 10,
+      "n_success": 4,
+      "pc_success": 40.0,
+      "pc_success_ci95": [
+        16.81803297062362,
+        68.73262302663417
+      ]
+    },
+    {
+      "task_group": "libero_spatial",
+      "task_id": 5,
+      "metrics": {
+        "sum_rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "max_rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "successes": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "video_paths": [
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_0.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_1.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_2.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_3.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_4.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_5.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_6.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_7.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_8.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1000
+          },
+          {
+            "episode_ix": 1,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1001
+          },
+          {
+            "episode_ix": 2,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1002
+          },
+          {
+            "episode_ix": 3,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1003
+          },
+          {
+            "episode_ix": 4,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1004
+          },
+          {
+            "episode_ix": 5,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1005
+          },
+          {
+            "episode_ix": 6,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1006
+          },
+          {
+            "episode_ix": 7,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1007
+          },
+          {
+            "episode_ix": 8,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1008
+          },
+          {
+            "episode_ix": 9,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1009
+          }
+        ]
+      },
+      "n_episodes": 10,
+      "n_success": 2,
+      "pc_success": 20.0,
+      "pc_success_ci95": [
+        5.668215145437524,
+        50.98375284633582
+      ]
+    },
+    {
+      "task_group": "libero_spatial",
+      "task_id": 6,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "successes": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "video_paths": [
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_0.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_1.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_2.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_3.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_4.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_5.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_6.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_7.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_8.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1000
+          },
+          {
+            "episode_ix": 1,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1001
+          },
+          {
+            "episode_ix": 2,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1002
+          },
+          {
+            "episode_ix": 3,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1003
+          },
+          {
+            "episode_ix": 4,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1004
+          },
+          {
+            "episode_ix": 5,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1005
+          },
+          {
+            "episode_ix": 6,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1006
+          },
+          {
+            "episode_ix": 7,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1007
+          },
+          {
+            "episode_ix": 8,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1008
+          },
+          {
+            "episode_ix": 9,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1009
+          }
+        ]
+      },
+      "n_episodes": 10,
+      "n_success": 7,
+      "pc_success": 70.0,
+      "pc_success_ci95": [
+        39.677814746114535,
+        89.2208732593699
+      ]
+    },
+    {
+      "task_group": "libero_spatial",
+      "task_id": 7,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "successes": [
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "video_paths": [
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_0.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_1.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_2.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_3.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_4.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_5.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_6.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_7.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_8.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1000
+          },
+          {
+            "episode_ix": 1,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1001
+          },
+          {
+            "episode_ix": 2,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1002
+          },
+          {
+            "episode_ix": 3,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1003
+          },
+          {
+            "episode_ix": 4,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1004
+          },
+          {
+            "episode_ix": 5,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1005
+          },
+          {
+            "episode_ix": 6,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1006
+          },
+          {
+            "episode_ix": 7,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1007
+          },
+          {
+            "episode_ix": 8,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1008
+          },
+          {
+            "episode_ix": 9,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1009
+          }
+        ]
+      },
+      "n_episodes": 10,
+      "n_success": 4,
+      "pc_success": 40.0,
+      "pc_success_ci95": [
+        16.81803297062362,
+        68.73262302663417
+      ]
+    },
+    {
+      "task_group": "libero_spatial",
+      "task_id": 8,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "successes": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        "video_paths": [
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_0.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_1.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_2.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_3.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_4.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_5.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_6.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_7.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_8.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1000
+          },
+          {
+            "episode_ix": 1,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1001
+          },
+          {
+            "episode_ix": 2,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1002
+          },
+          {
+            "episode_ix": 3,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1003
+          },
+          {
+            "episode_ix": 4,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1004
+          },
+          {
+            "episode_ix": 5,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1005
+          },
+          {
+            "episode_ix": 6,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1006
+          },
+          {
+            "episode_ix": 7,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1007
+          },
+          {
+            "episode_ix": 8,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1008
+          },
+          {
+            "episode_ix": 9,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1009
+          }
+        ]
+      },
+      "n_episodes": 10,
+      "n_success": 6,
+      "pc_success": 60.0,
+      "pc_success_ci95": [
+        31.267376973365828,
+        83.18196702937637
+      ]
+    },
+    {
+      "task_group": "libero_spatial",
+      "task_id": 9,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "successes": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        "video_paths": [
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_0.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_1.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_2.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_3.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_4.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_5.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_6.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_7.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_8.mp4",
+          "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": [],
+        "per_episode": [
+          {
+            "episode_ix": 0,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1000
+          },
+          {
+            "episode_ix": 1,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1001
+          },
+          {
+            "episode_ix": 2,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1002
+          },
+          {
+            "episode_ix": 3,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1003
+          },
+          {
+            "episode_ix": 4,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1004
+          },
+          {
+            "episode_ix": 5,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1005
+          },
+          {
+            "episode_ix": 6,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1006
+          },
+          {
+            "episode_ix": 7,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1007
+          },
+          {
+            "episode_ix": 8,
+            "sum_reward": 0.0,
+            "max_reward": 0.0,
+            "success": false,
+            "seed": 1008
+          },
+          {
+            "episode_ix": 9,
+            "sum_reward": 1.0,
+            "max_reward": 1.0,
+            "success": true,
+            "seed": 1009
+          }
+        ]
+      },
+      "n_episodes": 10,
+      "n_success": 7,
+      "pc_success": 70.0,
+      "pc_success_ci95": [
+        39.677814746114535,
+        89.2208732593699
+      ]
+    }
+  ],
+  "per_group": {
+    "libero_spatial": {
+      "avg_sum_reward": 0.54,
+      "avg_max_reward": 0.54,
+      "pc_success": 54.0,
+      "n_episodes": 100,
+      "n_success": 54,
+      "pc_success_ci95": [
+        44.264860323368225,
+        63.439191690975896
+      ],
+      "video_paths": [
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_0.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_1.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_2.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_3.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_4.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_5.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_6.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_7.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_8.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_9.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_0.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_1.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_2.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_3.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_4.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_5.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_6.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_7.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_8.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_9.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_0.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_1.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_2.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_3.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_4.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_5.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_6.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_7.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_8.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_9.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_0.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_1.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_2.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_3.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_4.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_5.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_6.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_7.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_8.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_9.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_0.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_1.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_2.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_3.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_4.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_5.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_6.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_7.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_8.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_9.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_0.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_1.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_2.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_3.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_4.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_5.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_6.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_7.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_8.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_9.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_0.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_1.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_2.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_3.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_4.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_5.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_6.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_7.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_8.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_9.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_0.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_1.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_2.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_3.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_4.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_5.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_6.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_7.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_8.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_9.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_0.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_1.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_2.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_3.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_4.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_5.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_6.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_7.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_8.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_9.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_0.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_1.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_2.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_3.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_4.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_5.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_6.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_7.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_8.mp4",
+        "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_9.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 0.54,
+    "avg_max_reward": 0.54,
+    "pc_success": 54.0,
+    "n_episodes": 100,
+    "n_success": 54,
+    "pc_success_ci95": [
+      44.264860323368225,
+      63.439191690975896
+    ],
+    "eval_s": 545.4703812599182,
+    "eval_ep_s": 5.45470381975174,
+    "video_paths": [
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_0.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_1.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_2.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_3.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_4.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_5.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_6.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_7.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_8.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_0/eval_episode_9.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_0.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_1.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_2.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_3.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_4.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_5.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_6.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_7.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_8.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_1/eval_episode_9.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_0.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_1.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_2.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_3.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_4.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_5.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_6.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_7.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_8.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_2/eval_episode_9.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_0.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_1.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_2.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_3.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_4.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_5.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_6.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_7.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_8.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_3/eval_episode_9.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_0.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_1.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_2.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_3.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_4.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_5.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_6.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_7.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_8.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_4/eval_episode_9.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_0.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_1.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_2.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_3.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_4.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_5.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_6.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_7.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_8.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_5/eval_episode_9.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_0.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_1.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_2.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_3.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_4.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_5.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_6.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_7.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_8.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_6/eval_episode_9.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_0.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_1.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_2.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_3.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_4.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_5.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_6.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_7.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_8.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_7/eval_episode_9.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_0.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_1.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_2.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_3.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_4.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_5.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_6.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_7.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_8.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_8/eval_episode_9.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_0.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_1.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_2.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_3.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_4.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_5.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_6.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_7.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_8.mp4",
+      "/opt/ml/output/data/ablation_nas10/videos/libero_spatial_9/eval_episode_9.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

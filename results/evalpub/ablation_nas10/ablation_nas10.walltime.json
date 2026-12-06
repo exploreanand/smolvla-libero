@@ -1,0 +1,9 @@
+{
+  "name": "ablation_nas10",
+  "returncode": 0,
+  "wall_seconds": 579.4,
+  "policy": "HuggingFaceVLA/smolvla_libero",
+  "n_episodes": "10",
+  "batch_size": "10",
+  "n_action_steps": "10"
+}

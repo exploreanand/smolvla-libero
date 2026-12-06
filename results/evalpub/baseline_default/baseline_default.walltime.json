@@ -1,0 +1,9 @@
+{
+  "name": "baseline_default",
+  "returncode": 0,
+  "wall_seconds": 2030.3,
+  "policy": "HuggingFaceVLA/smolvla_libero",
+  "n_episodes": "10",
+  "batch_size": "10",
+  "n_action_steps": "None"
+}
